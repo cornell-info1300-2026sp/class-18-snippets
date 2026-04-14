@@ -1,0 +1,22 @@
+Cookie Banner:
+
+when #cookie-accept-button is clicked:
+   add .hidden to #cookie-banner
+
+
+Gallery:
+
+when #buttonA is clicked:
+  remove .hidden to #itemA
+  add .hidden from #itemB
+  add .hidden to #itemC
+
+when #buttonB is clicked:
+  add .hidden to #itemA
+  remove .hidden from #itemB
+  add .hidden to #itemC
+
+when #buttonC is clicked:
+  add .hidden to #itemA
+  add .hidden from #itemB
+  remove .hidden to #itemC
